@@ -35,6 +35,11 @@ $app->configure('elasticsearch');
 $app->register(\DishCheng\LaraLumenElasticSearch\LaraElasticSearchProvider::class);
 ```
 
+If laravel 
+```
+ php artisan vendor:publish --provider="DishCheng\LaraLumenElasticSearch\LaraElasticSearchProvider"
+```
+
 ## Usage
 ### Set Model
 ```php
