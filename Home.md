@@ -117,7 +117,7 @@ Order::deleteModelIndex();
 ### Index all documents
 use `chunkBy`
 ```php
-Order::allReIndex(3000, 'created_at');
+Order::allReIndex(3000, 'created_at',$columns=['*'],$connection='');
 ```
 
 ### Index some documents
@@ -203,5 +203,5 @@ Order::mappingExists();
 //                ]
 //            ],
         ]));
-dd($res, $res->getItems(), $res->totalHitsNumber(), $res->maxScore(),$res->getAggregations(),$res->getHits());
+dd($res, $res->getItems(), $res->totalHitsNumber(), $res->maxScore(),$res->getAggregations(),$res->getHits(),$res->took());
 ```
