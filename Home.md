@@ -57,14 +57,7 @@ class Order extends Model
 
     protected $table='orders';
     
-    /**
-     * setIndexName
-     * @return string
-     */
-    public function indexName()
-    {
-        return 'order_index';
-    }
+    public $esIndexName='order_products';
 
     /**
      * set es connect if not use config setting
