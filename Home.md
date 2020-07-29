@@ -57,7 +57,7 @@ class Order extends Model
 
     protected $table='orders';
     
-    public $esIndexName='order_products';
+    protected $esIndexName='order_products';
 
     /**
      * set es connect if not use config setting
